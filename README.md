@@ -48,8 +48,8 @@ Matplotlib,
 Seaborn,
 Plotly,
 scipy.stats,
-Future Improvements,
 
+# Future Improvements
 # Possible next steps include:
 
 Conducting geospatial analysis of commercial and residential areas
